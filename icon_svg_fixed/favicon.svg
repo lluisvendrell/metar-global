@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64" height="64"
+     viewBox="-4.269 -4.705 100 100"
+     preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="sun-gradient" cx="27.7949" cy="27.7949" r="25.7949" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCE90A"/>
+      <stop offset="1" stop-color="#F7B234"/>
+    </radialGradient>
+  </defs>
+  <!-- Se conserva el dibujo completo y se centra verticalmente en el lienzo cuadrado. -->
+  <g transform="translate(0 21)">
+    <circle fill="url(#sun-gradient)" stroke="#FFFFFF" stroke-width="4"
+            cx="27.795" cy="27.794" r="25.795"/>
+    <path fill="#FFFFFF" stroke="#808080" stroke-width="4"
+          stroke-linecap="round" stroke-linejoin="round"
+          d="M24.055,55.641h58.306
+             c0,0,7.567,0.488,7.078-7.809
+             c-0.488-8.299-9.52-8.299-9.52-8.299
+             s2.931-7.32-1.707-11.226
+             c-4.637-3.906-10.007-1.71-10.007-1.71
+             s-2.684-11.224-16.594-11.224
+             c-20.768,0-20.743,19.034-20.743,19.034
+             s-16.597-5.132-16.597,10.493
+             C14.272,55.927,24.055,55.641,24.055,55.641z"/>
+  </g>
+</svg>
