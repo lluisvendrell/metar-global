@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+     x="0px" y="0px" width="100px" height="100px"
+     viewBox="-22.5 -28.475 100 100"
+     enable-background="new -22.5 -28.475 100 100"
+     xml:space="preserve">
+  <!-- White outline creates contrast around the grey volcano -->
+  <path d="M2 34 L17 13 L24 22 L34 5 L53 34 Z"
+        fill="#777777" stroke="#FFFFFF" stroke-width="3.8"
+        stroke-linejoin="round"/>
+  <path d="M29.5 10.5 Q34 14 38.5 10.5"
+        fill="none" stroke="#555555" stroke-width="1.7"
+        stroke-linecap="round"/>
+  <!-- Ash particles: grey centres with white outlines -->
+  <g fill="#A6A6A6" stroke="#FFFFFF" stroke-width="1.5">
+    <circle cx="10" cy="5" r="2.4"/>
+    <circle cx="22" cy="2.5" r="1.8"/>
+    <circle cx="43" cy="8" r="2.5"/>
+    <circle cx="51" cy="17" r="1.7"/>
+    <circle cx="7" cy="19" r="1.5"/>
+  </g>
+</svg>

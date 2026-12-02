@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+     x="0px" y="0px" width="100px" height="100px"
+     viewBox="-22.5 -28.475 100 100"
+     enable-background="new -22.5 -28.475 100 100"
+     xml:space="preserve">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#FFFFFF" stroke-width="7.2">
+      <path d="M2 5 C8 0 13 10 19 5 S30 0 36 5 S47 10 53 5"/>
+      <path d="M2 19 C8 14 13 24 19 19 S30 14 36 19 S47 24 53 19"/>
+      <path d="M2 33 C8 28 13 38 19 33 S30 28 36 33 S47 38 53 33"/>
+    </g>
+    <g stroke="#929292" stroke-width="4.8">
+      <path d="M2 5 C8 0 13 10 19 5 S30 0 36 5 S47 10 53 5"/>
+      <path d="M2 19 C8 14 13 24 19 19 S30 14 36 19 S47 24 53 19"/>
+      <path d="M2 33 C8 28 13 38 19 33 S30 28 36 33 S47 38 53 33"/>
+    </g>
+  </g>
+</svg>

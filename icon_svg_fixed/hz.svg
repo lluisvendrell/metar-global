@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Calima">
+  <g transform="translate(32 32) scale(0.8) translate(-32 -32)">
+  <g fill="none" stroke-linecap="round">
+    <path d="M12 18H52 M7 32H57 M12 46H52"
+          stroke="#777777" stroke-width="10"/>
+    <path d="M12 18H52 M7 32H57 M12 46H52"
+          stroke="#D9BD79" stroke-width="6"/>
+  </g>
+
+  </g>
+</svg>

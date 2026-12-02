@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" width="64" height="56" role="img" aria-label="arena">
+  <g transform="translate(32 28) scale(0.8) translate(-32 -28)">
+  <g fill="none">
+    <line x1="12" y1="14" x2="52" y2="14" stroke="#777777" stroke-width="10" stroke-linecap="round"/>
+    <line x1="12" y1="14" x2="52" y2="14" stroke="#C6A77A" stroke-width="6" stroke-linecap="round"/>
+    <line x1="7" y1="28" x2="57" y2="28" stroke="#777777" stroke-width="10" stroke-linecap="round"/>
+    <line x1="7" y1="28" x2="57" y2="28" stroke="#C6A77A" stroke-width="6" stroke-linecap="round"/>
+    <line x1="12" y1="42" x2="52" y2="42" stroke="#777777" stroke-width="10" stroke-linecap="round"/>
+    <line x1="12" y1="42" x2="52" y2="42" stroke="#C6A77A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  </g>
+</svg>

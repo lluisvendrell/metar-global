@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="100px" height="100px" viewBox="-10.405 -17.777 100 100" xml:space="preserve">
+  <defs>
+    <style>
+      .rain-q { fill: none; stroke: #2388D8; stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; }
+      .rain-dot { fill: #2388D8; }
+    </style>
+  </defs>
+  <!-- Nube original de bkn.svg, conservada sin modificaciones -->
+  <path fill="#FFFFFF" stroke="#808080" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M11.783,42.267h58.306
+  c0,0,7.567,0.488,7.078-7.809c-0.488-8.299-9.52-8.299-9.52-8.299s2.931-7.32-1.707-11.226c-4.637-3.906-10.007-1.71-10.007-1.71
+  S53.25,2,39.34,2C18.572,2,18.597,21.034,18.597,21.034S2,15.902,2,31.527C2,42.553,11.783,42.267,11.783,42.267z"/>
+  <!-- Un unico interrogante azul cayendo como precipitacion -->
+  <g transform="translate(10 3) scale(0.78)">
+    <path fill="none" stroke="#2388D8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"
+      d="M34,54 C34,46 43,44 50,47 C60,51 58,61 51,67 C47,70 45,72 45,77"/>
+    <circle fill="#2388D8" cx="45" cy="87" r="3.8"/>
+  </g>
+</svg>

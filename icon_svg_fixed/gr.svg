@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" [
+	<!ENTITY ns_flows "http://ns.adobe.com/Flows/1.0/">
+]>
+<svg role="img" aria-label="Granizo y precipitación engelante" version="1.1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+	 x="0px" y="0px" width="100px" height="100px" viewBox="-9.869 -16.811 100 100" enable-background="new -9.869 -16.811 100 100"
+	 xml:space="preserve">
+<defs>
+</defs>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="41.1841" y1="2" x2="41.1841" y2="41.5882">
+	<stop  offset="0" style="stop-color:#CCCCCC"/>
+	<stop  offset="0.1845" style="stop-color:#C7C7C7"/>
+	<stop  offset="0.3881" style="stop-color:#BABABA"/>
+	<stop  offset="0.6009" style="stop-color:#A4A4A4"/>
+	<stop  offset="0.8186" style="stop-color:#858585"/>
+	<stop  offset="1" style="stop-color:#666666"/>
+</linearGradient>
+<path fill="url(#SVGID_1_)" stroke="#3B3B3B" stroke-width="4" stroke-linejoin="round" d="M12.829,43.053h59.445
+	c0,0,7.711,0.498,7.215-7.963c-0.5-8.459-9.703-8.459-9.703-8.459s2.984-7.463-1.742-11.445c-4.73-3.98-10.203-1.74-10.203-1.74
+	S55.103,2,40.923,2C19.751,2,19.774,21.406,19.774,21.406S2.856,16.174,2.856,32.104C2.856,43.346,12.829,43.053,12.829,43.053z"/>
+
+<polygon fill="#FFFFFF" stroke="#37A8DB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="
+	37.212,53.336 43.22,42.926 49.231,53.336 "/>
+<polygon fill="#FFFFFF" stroke="#37A8DB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="
+	50.853,66.977 56.86,56.566 62.872,66.977 "/>
+<polygon fill="#FFFFFF" stroke="#37A8DB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="
+	59.837,49.336 65.845,38.926 71.856,49.336 "/>
+</svg>
